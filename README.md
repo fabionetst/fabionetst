@@ -1,37 +1,52 @@
-<div align="center">
+# Olá, eu sou o Fábio! 👋
 
-# 🎉 Congratulations fabionetst! 🎉
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na Estácio e profissional de **Suporte Técnico em TI**, atualmente em transição e foco total na carreira de **Desenvolvimento Front-end**.
 
-<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
-
-### 🌟 You've successfully completed the exercise! 🌟
-
-## 🚀 Share Your Success!
-
-**Show off your new skills and inspire others!**
-
-<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Ffabionetst%2Ffabionetst%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
-</a>
-<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Ffabionetst%2Ffabionetst%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
-</a>
-<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2Ffabionetst%2Ffabionetst%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
-</a>
-
-### 🎯 What's Next?
-
-**Keep the momentum going!**
-
-[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/fabionetst/fabionetst/issues/1)
-[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://learn.github.com/skills))
-
-*There's no better way to learn than building things!* 🚀
-
-</div>
+De **Sete Lagoas, MG**, também crio conteúdo curto sobre tecnologia, programação e hardware nas redes sociais sob o `@fabionetst`.
 
 ---
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+### 🚀 Foco Atual & Estudos
+- Construindo bases sólidas em **HTML5, CSS3, JavaScript moderno e TypeScript**.
+- Desenvolvendo aplicações web interativas com **React + Vite**.
+- Estudando **Computação em Nuvem (AWS)** e praticando inglês técnico para leitura de documentação.
+- Aplicando boas práticas de versionamento com **Git e GitHub**.
 
+---
+
+### 💻 Tecnologias e Ferramentas
+
+**Front-end & Web**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Outras linguagens que já explorei / uso**
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Ambiente & Ferramentas**
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
+---
+
+### 📌 Projetos em Destaque
+
+- **[Loterias](https://github.com/fabionetst/loterias)** — Simulador estatístico e gerador de números interativo (Lotofácil) construído com HTML, CSS e TypeScript, hospedado no GitHub Pages.
+  - 🔗 [Acessar projeto](https://fabionetst.github.io/loterias/lotofacil.html)
+- **[Vitrine fabionetst](https://github.com/fabionetst/vitrine-fabionetst)** — Aplicação web mobile-first de vitrine de produtos de tecnologia e setup, desenvolvida com React, TypeScript e consumo de dados via JSON.
+- **[Loterias Desktop](https://github.com/fabionetst/loterias-desktop-cpp)** — Versão desktop em C++ para estudos de lógica e controle de baixo nível.
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="center">
+  <img height="1
